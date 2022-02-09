@@ -4,6 +4,18 @@
 
 [08/09/2021 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20210908_ET-DRC_OnlineMeeting.pdf)
 
+[14/07/2021 Meeting (DAYCLI subgroup)](https://github.com/ET-DRC/Home/tree/main/Meetings/20210714_DAYCLI.pdf)
+
+[28/06/2021 Meeting (DAYCLI subgroup)](https://github.com/ET-DRC/Home/tree/main/Meetings/20210628_DAYCLI.pdf)
+
+[06/06/2021 Meeting (DAYCLI subgroup)](https://github.com/ET-DRC/Home/tree/main/Meetings/20210606_DAYCLI.pdf)
+
+04/05/2021 Meeting (DAYCLI subgroup)
+
+04/04/2021 Meeting (DAYCLI subgroup)
+
+19/02/2021 Meeting (DAYCLI subgroup)
+
 [18/02/2021 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20210218_Report_Daycli.pdf)
 
 [13/01/2021 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/Climatological_Standard_Normals.pdf)
