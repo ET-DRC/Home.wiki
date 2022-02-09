@@ -17,4 +17,4 @@
 
 [02/12/2020 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20211020_DRAFT_OnlineMeeting.pdf)
 
-[27/11/2020 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20211020_DRAFT_OnlineMeeting.pdf)
+[27/11/2020 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20201130_KickOff_ET-DRC_V3.pdf)
