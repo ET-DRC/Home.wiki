@@ -11,9 +11,9 @@
 
 [18/02/2021 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20211020_DRAFT_OnlineMeeting.pdf)
 
-[13/01/2021 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20211020_DRAFT_OnlineMeeting.pdf)
+[13/01/2021 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/Climatological Standard Normals.pdf)
 
-[09/12/2020 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20211020_DRAFT_OnlineMeeting.pdf)
+[09/12/2020 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20201209_Team-Meeting-ET-DRC_V2.pdf)
 
 [02/12/2020 Meeting](https://github.com/ET-DRC/Home/tree/main/Meetings/20201202_Team-Meeting-ET-DRC_V5.pdf)
 
