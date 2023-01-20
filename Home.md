@@ -1,3 +1,5 @@
+[19/01/2023 Meeting ET-DRC](https://github.com/ET-DRC/Home/tree/main/Meetings/20230119_ET-DRC_OnlineMeeting190123.pdf)
+
 [17/08/2022 Meeting ET-DRC](https://github.com/ET-DRC/Home/tree/main/Meetings/ET-DRC_OnlineMeeting_20220817_Agenda_Draft2.pdf)
 
 [13/07/2022 Meeting ET-DRC](https://github.com/ET-DRC/Home/tree/main/Meetings/20220713_ET-DRC_OnlineMeeting_Finale.pdf)
