@@ -1,6 +1,13 @@
 # Session
 hybrid format : face to face and videoconferencing remote access
-hours : 9:00 to 17:00 Central European Time (CET) with short breaks during morning and afternoon sessions and 90 minutes lunch break 
+hours : 9:00 to 17:00 Central European Time (CET) with short breaks during morning and afternoon sessions and 90 minutes lunch break
+For each item nominate:
+* a chair,
+* a timekeeper,
+* a minute taker,
+* a facilitator for the ppt,
+* a zoom watcher,
+* and positive and productive participants! 
 
 # Wednesday 6 December 2023
 
