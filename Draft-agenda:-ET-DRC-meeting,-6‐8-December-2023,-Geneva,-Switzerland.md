@@ -1,8 +1,12 @@
-General draft agenda 
+General draft agenda ([ET-DRC_DraftAgenda.pdf](https://github.com/ET-DRC/Home/files/13536324/ET-DRC_DraftAgenda.pdf))
 
 # Session
+
+
 hybrid format : face to face and videoconferencing remote access
+
 hours : 9:00 to 17:00 Central European Time (CET) with short breaks during morning and afternoon sessions and 90 minutes lunch break
+
 For each item nominate: a chair, a timekeeper, a minute taker, a facilitator for the ppt, a zoom watcher and positive and productive participants!
 
 # Wednesday 6 December 2023
@@ -32,25 +36,58 @@ WMO/ Climate Europe 2 Focal Points, Nakiete MSEMO & Douglas CRIPE
 ### WMO
 WMO landscape ([20231202_WMO_Landscape.pdf](https://github.com/ET-DRC/Home/files/13536235/20231202_WMO_Landscape.pdf)), Denis
 
-Use case: W3C Provenance of Climate Data, 
+Use case: W3C Provenance of Climate Data ([UseCase_1_Spatial Data W3C.pdf](https://github.com/ET-DRC/Home/files/13536292/UseCase_1_Spatial.Data.W3C.pdf)), William
+
 
 Use case: Provenance and Lineage in Data Management ([Use case provenance data management.pdf](https://github.com/ET-DRC/Home/files/13536259/Use.case.provenance.data.management.pdf)), Denis
 
 
-Trustworthiness in datasets: SMM-CD
-Development of the Climate Data Model
+Trustworthiness in datasets: SMM-CD, Peng
+
+Development of the Climate Data Model, Dave
 
 ### Climate Europe 2
 PROV Templates in Climate4Impact and KNMI Landscape
+
 PROV in ESMValTool
+
 PROV in Ophidia and YProv
+
 
 # Thursday 7 December 2023
 
+## Morning: Dataset Assement (SMM)
+Brainstorming on strategy for promoting and accelerating dataset assessment incl. climate indicators for WMO Climate Catalogue.
+Introductory presentation by Christina on the status of datasets assessments and WMO Climate Catalogue. Discussion on how to proceed with additional assessments (Provenance ?), Standard and implementation machine to machine (Peng) ?
 
+Christina, Robert, Uli, Peng
 
+## Afternoon: Marine Climatology
+The SERCOM Management Group (MG) decided to move ownership of marine climatology from SC MMO to SC CLI (already captured in ToR of SC CLI). It was also decided to move marine climatology content from WMO 558 and WMO 471 to WMO 1238 (Manual on High-Quality Global Data Management Framework for Climate) and relevant documents. 
+
+William to present the current planning for materializing the above decision based on his work during the ET DRC working session preparatory phase (27 Nov.- 5 Dec). The meeting participants will discuss further implications.
+
+William, Axel
 
 # Friday 8 December 2023
+
+## Morning
+WMO 1238 and WMO 49 incl. aspects of/links to hydrology and marine
+William, Peng, Axel, Uli
+
+## Afternoon
+
+Wrap-up and full ET DRC meeting (hybrid), William, Peng, Axel, Uli
+
+* SERCOM-3 preparations (Christina, Denis, Peer)
+* Miscellaneous (all)
+* 	Data Rescue guidelines, portal and EW4All support (Peer)
+* 	Short feedback on recent GCOS Lead Centres meeting (Peer)
+* 	Training on basic climate statistics (Peer)
+* 	OpenCDMS and Climate Data Model (Peer, Denis, Dave (tbc))
+* Closure and next meeting (Christina and Denis)
+
+
 
 
 # Expected deliverables
