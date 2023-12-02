@@ -28,7 +28,7 @@ DAYCLI brainstorming, all
 
 Concept note
 
-Agenda of the Climate Data Provenance session ()
+Agenda of the Climate Data Provenance session ([Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536401/Agenda_WMO-CE2_Provenance.pdf))
 
 Climate Europe 2 and Work Package 2 introduction, Christian Pagé
 
