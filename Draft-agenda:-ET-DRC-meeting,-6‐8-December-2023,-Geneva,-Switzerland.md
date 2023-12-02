@@ -27,7 +27,12 @@ all
 ## Afternoon
 Agenda of the Climate Data Provenance session [Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536149/Agenda_WMO-CE2_Provenance.pdf)
 
+# Thursday 7 December 2023
 
+
+
+
+# Friday 8 December 2023
 
 
 # Expected deliverables
