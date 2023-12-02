@@ -13,7 +13,7 @@ Session starts at 09:30 CET
 Peer, Christina, Denis
 ### Status on WMO-No.1131 "Climate Data Management System Specifications"
 William and Denis
-### DAYCLI introduction,[20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf)
+### DAYCLI introduction ([20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf))
 Denis
 ### DAYCLI handbook
 William
@@ -22,14 +22,19 @@ all
 
 ## Afternoon: Provenance
 Concept note
-Agenda of the Climate Data Provenance session [Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536149/Agenda_WMO-CE2_Provenance.pdf)
+
+Agenda of the Climate Data Provenance session ([Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536149/Agenda_WMO-CE2_Provenance.pdf))
+
 Climate Europe 2 and Work Package 2 introduction, Christian Pagé
+
 WMO/ Climate Europe 2 Focal Points, Nakiete MSEMO & Douglas CRIPE 
 
 ### WMO
-WMO landscape,[20231202_WMO_Landscape.pdf](https://github.com/ET-DRC/Home/files/13536235/20231202_WMO_Landscape.pdf)
+WMO landscape ([20231202_WMO_Landscape.pdf](https://github.com/ET-DRC/Home/files/13536235/20231202_WMO_Landscape.pdf)), Denis
+
 Use case: W3C Provenance of Climate Data, 
-Use case: Provenance and Lineage in Data Management [Use case provenance data management.pdf](https://github.com/ET-DRC/Home/files/13536259/Use.case.provenance.data.management.pdf), Denis
+
+Use case: Provenance and Lineage in Data Management ([Use case provenance data management.pdf](https://github.com/ET-DRC/Home/files/13536259/Use.case.provenance.data.management.pdf)), Denis
 
 
 Trustworthiness in datasets: SMM-CD
