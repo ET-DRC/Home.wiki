@@ -15,7 +15,7 @@ Session starts at 09:30 CET
 ## Morning
 ### Opening
 ### Status on WMO-No.1131 "Climate Data Management System Specifications", William and Denis
-### DAYCLI introduction, Denis[20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf)
+### DAYCLI introduction,[20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf), Denis
 ### DAYCLI handbook, William
 ### DAYCLI brainstorming, all
 
