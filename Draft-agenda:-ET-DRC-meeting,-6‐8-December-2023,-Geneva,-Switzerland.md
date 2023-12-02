@@ -1,18 +1,14 @@
+General draft agenda 
+
 # Session
 hybrid format : face to face and videoconferencing remote access
 hours : 9:00 to 17:00 Central European Time (CET) with short breaks during morning and afternoon sessions and 90 minutes lunch break
-For each item nominate:
-* a chair,
-* a timekeeper,
-* a minute taker,
-* a facilitator for the ppt,
-* a zoom watcher,
-* and positive and productive participants! 
+For each item nominate: a chair, a timekeeper, a minute taker, a facilitator for the ppt, a zoom watcher and positive and productive participants!
 
 # Wednesday 6 December 2023
 
 Session starts at 09:30 CET
-## Morning
+## Morning:  WMO-No. 1131 and DAYCLI
 ### Opening
 Peer, Christina, Denis
 ### Status on WMO-No.1131 "Climate Data Management System Specifications"
@@ -24,8 +20,25 @@ William
 ### DAYCLI brainstorming
 all
 
-## Afternoon
+## Afternoon: Provenance
+Concept note
 Agenda of the Climate Data Provenance session [Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536149/Agenda_WMO-CE2_Provenance.pdf)
+Climate Europe 2 and Work Package 2 introduction, Christian Pagé
+WMO/ Climate Europe 2 Focal Points, Nakiete MSEMO & Douglas CRIPE 
+
+### WMO
+WMO landscape,[20231202_WMO_Landscape.pdf](https://github.com/ET-DRC/Home/files/13536235/20231202_WMO_Landscape.pdf)
+Use case: W3C Provenance of Climate Data, 
+Use case: Provenance and Lineage in Data Management [Use case provenance data management.pdf](https://github.com/ET-DRC/Home/files/13536259/Use.case.provenance.data.management.pdf), Denis
+
+
+Trustworthiness in datasets: SMM-CD
+Development of the Climate Data Model
+
+### Climate Europe 2
+PROV Templates in Climate4Impact and KNMI Landscape
+PROV in ESMValTool
+PROV in Ophidia and YProv
 
 # Thursday 7 December 2023
 
