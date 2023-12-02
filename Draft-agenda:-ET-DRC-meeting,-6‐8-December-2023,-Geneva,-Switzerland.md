@@ -1,13 +1,14 @@
 General draft agenda ([ET-DRC_DraftAgenda.pdf](https://github.com/ET-DRC/Home/files/13536324/ET-DRC_DraftAgenda.pdf))
 
-# Session
-
+###  Session
 
 hybrid format : face to face and videoconferencing remote access
 
 hours : 9:00 to 17:00 Central European Time (CET) with short breaks during morning and afternoon sessions and 90 minutes lunch break
 
-For each item nominate: a chair, a timekeeper, a minute taker, a facilitator for the ppt, a zoom watcher and positive and productive participants!
+For each item nominate: a chair, a timekeeper, a minute taker, a facilitator for the ppt, a zoom watcher and positive and productive participant
+
+
 
 # Wednesday 6 December 2023
 
@@ -71,7 +72,7 @@ William, Axel
 
 # Friday 8 December 2023
 
-## Morning
+## Morning WMO-No.1238 and WMO-No.49
 WMO 1238 and WMO 49 incl. aspects of/links to hydrology and marine
 William, Peng, Axel, Uli
 
