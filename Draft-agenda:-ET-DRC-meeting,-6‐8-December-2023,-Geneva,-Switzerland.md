@@ -14,13 +14,18 @@ For each item nominate:
 Session starts at 09:30 CET
 ## Morning
 ### Opening
-### Status on WMO-No.1131 "Climate Data Management System Specifications", William and Denis
-### DAYCLI introduction,[20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf), Denis
-### DAYCLI handbook, William
-### DAYCLI brainstorming, all
+Peer, Christina, Denis
+### Status on WMO-No.1131 "Climate Data Management System Specifications"
+William and Denis
+### DAYCLI introduction,[20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf)
+Denis
+### DAYCLI handbook
+William
+### DAYCLI brainstorming
+all
 
 ## Afternoon
-Agenda of the Climate Data Provenance
+Agenda of the Climate Data Provenance session [Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536149/Agenda_WMO-CE2_Provenance.pdf)
 
 
 
@@ -33,4 +38,4 @@ Agenda of the Climate Data Provenance
 * Draft action plan for promoting regional, subregional and national dataset assessment incl. climate indicators for WMO Climate Catalogue
 * Draft requirements list for Climate Data Provenance
 * Draft implications for updates of WMO-No. 1238 and WMO-No. 49
-[20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf)
+
