@@ -9,18 +9,18 @@ For each item nominate: a chair, a timekeeper, a minute taker, a facilitator for
 
 Session starts at 09:30 CET
 ## Morning:  WMO-No. 1131 and DAYCLI
-### Opening
-Peer, Christina, Denis
-### Status on WMO-No.1131 "Climate Data Management System Specifications"
-William and Denis
-### DAYCLI introduction ([20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf))
-Denis
-### DAYCLI handbook
-William
-### DAYCLI brainstorming
-all
+Opening, Peer, Christina, Denis
+
+Status on WMO-No.1131 "Climate Data Management System Specifications", William and Denis
+
+DAYCLI introduction ([20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf)), Denis
+
+DAYCLI handbook, William
+
+DAYCLI brainstorming, all
 
 ## Afternoon: Provenance
+
 Concept note
 
 Agenda of the Climate Data Provenance session ([Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536149/Agenda_WMO-CE2_Provenance.pdf))
