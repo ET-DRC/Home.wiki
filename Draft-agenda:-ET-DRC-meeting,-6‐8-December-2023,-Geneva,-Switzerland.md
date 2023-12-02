@@ -6,11 +6,11 @@ hours : 9:00 to 17:00 Central European Time (CET) with short breaks during morni
 
 Session starts at 09:30 CET
 ## Morning
-### ## Opening
-### ## Status on WMO-No.1131 "Climate Data Management System Specifications"
-DAYCLI introduction, Denis
-DAYCLI handbook, William
-DAYCLI brainstorming, all
+### Opening
+### Status on WMO-No.1131 "Climate Data Management System Specifications", William and Denis
+### DAYCLI introduction, Denis
+### DAYCLI handbook, William
+### DAYCLI brainstorming, all
 
 ## Afternoon
 Agenda of the Climate Data Provenance
