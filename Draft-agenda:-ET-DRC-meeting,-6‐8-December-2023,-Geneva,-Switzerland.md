@@ -49,7 +49,7 @@ Trustworthiness in datasets: SMM-CD, Peng
 Development of the Climate Data Model, Dave
 
 ### Climate Europe 2
-[PROV Templates in Climate4Impact and KNMI Landscape](https://b2drop.eudat.eu/s/j5FgX5GyTJXFFPt)
+[PROV Templates in Climate4Impact and KNMI Landscape]
 
 PROV in ESMValTool
 
