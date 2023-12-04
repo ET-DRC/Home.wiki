@@ -31,7 +31,8 @@ Concept note ([Provenance workshop series.pdf](https://github.com/ET-DRC/Home/fi
 Agenda of the Climate Data Provenance 
 ([Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536401/Agenda_WMO-CE2_Provenance.pdf))
 
-Climate Europe 2 and Work Package 2 introduction, Christian Pagé
+Climate Europe 2 and Work Package 2 introduction, ([climateurope2_WP2_ET-DRC_intro.pdf](https://github.com/ET-DRC/Home/files/13549598/climateurope2_WP2_ET-DRC_intro.pdf)), Christian Pagé
+
 
 WMO/ Climate Europe 2 Focal Points, Nakiete MSEMO & Douglas CRIPE 
 
