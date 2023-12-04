@@ -26,7 +26,7 @@ DAYCLI brainstorming, all
 
 ## Afternoon: Provenance
 
-Concept note ([Provenance workshop series.pdf](https://github.com/ET-DRC/Home/files/13544350/Provenance.workshop.series.pdf)
+Concept note ([Provenance workshop series.pdf](https://github.com/ET-DRC/Home/files/13544350/Provenance.workshop.series.pdf))
 
 Agenda of the Climate Data Provenance 
 ([Agenda_WMO-CE2_Provenance.pdf](https://github.com/ET-DRC/Home/files/13536401/Agenda_WMO-CE2_Provenance.pdf))
