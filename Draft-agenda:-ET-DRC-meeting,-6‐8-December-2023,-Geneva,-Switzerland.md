@@ -19,7 +19,7 @@ Opening, Peer, Christina, Denis
 
 Status on WMO-No.1131 "Climate Data Management System Specifications", William and Denis
 
-(11:20 am) DAYCLI introduction ([20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf)), Denis
+(11:20 am) DAYCLI introduction ([20231205_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13571405/20231205_DAYCLI.pdf)), Denis
 
 DAYCLI handbook, William
 
