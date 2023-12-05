@@ -12,13 +12,14 @@ For each item nominate: a chair, a timekeeper, a minute taker, a facilitator for
 
 # Wednesday 6 December 2023
 
-Session starts at 09:30 CET
+Session starts at 09:30 CET, morning tea 11am for 20 mn, lunch 12:30-14:00, afternoon tea 03:30- 3:50
+
 ## Morning:  WMO-No. 1131 and DAYCLI
 Opening, Peer, Christina, Denis
 
 Status on WMO-No.1131 "Climate Data Management System Specifications", William and Denis
 
-DAYCLI introduction ([20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf)), Denis
+(11:20 am) DAYCLI introduction ([20231128_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13536065/20231128_DAYCLI.pdf)), Denis
 
 DAYCLI handbook, William
 
