@@ -12,7 +12,7 @@ For each item nominate: a chair, a timekeeper, a minute taker, a facilitator for
 
 # Wednesday 6 December 2023
 
-Session starts at 09:30 CET, morning tea 11am for 20 mn, lunch 12:30-14:00, afternoon tea 03:30- 3:50
+Session starts at 09:30 CET, morning tea 11:00-11:20 am, lunch 12:30-14:00, afternoon tea 03:30-3:50 pm
 
 ## Morning:  WMO-No. 1131 and DAYCLI
 Opening, Peer, Christina, Denis
