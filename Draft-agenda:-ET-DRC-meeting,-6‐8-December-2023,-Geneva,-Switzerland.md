@@ -46,7 +46,7 @@ Use case: W3C Provenance of Climate Data ([UseCase_1_Spatial Data W3C.pdf](https
 Use case: Provenance and Lineage in Data Management ([Use case provenance data management.pdf](https://github.com/ET-DRC/Home/files/13536259/Use.case.provenance.data.management.pdf)), Denis
 
 
-Trustworthiness in datasets: SMM-CD, Peng
+WMO Stewardship Maturity Matrix for Climate Data (SMM-CD) –Introduction & Provenance ([20231206_WMO_SMM-CD_GePeng.pdf](https://github.com/ET-DRC/Home/files/13570324/20231206_WMO_SMM-CD_GePeng.pdf)), Peng
 
 Development of the Climate Data Model, Dave
 
