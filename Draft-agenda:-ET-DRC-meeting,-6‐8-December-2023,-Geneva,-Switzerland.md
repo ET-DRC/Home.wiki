@@ -22,7 +22,7 @@ Status on WMO-No.1131 ([20231205_CDMS_Specs.pdf](https://github.com/ET-DRC/Home/
 
 (11:20 am) DAYCLI introduction ([20231205_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13571405/20231205_DAYCLI.pdf)), Denis
 
-DAYCLI handbook, William
+DAYCLI handbook ([20231206 - DAYCLI handbook.pdf](https://github.com/ET-DRC/Home/files/13572425/20231206.-.DAYCLI.handbook.pdf)), William
 
 DAYCLI brainstorming, all
 
