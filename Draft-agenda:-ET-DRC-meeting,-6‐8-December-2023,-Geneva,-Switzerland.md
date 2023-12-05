@@ -17,7 +17,8 @@ Session starts at 09:30 CET, morning tea 11:00-11:20 am, lunch 12:30-14:00, afte
 ## Morning:  WMO-No. 1131 and DAYCLI
 Opening, Peer, Christina, Denis
 
-Status on WMO-No.1131 "Climate Data Management System Specifications", William and Denis
+Status on WMO-No.1131 ([20231205_CDMS_Specs.pdf](https://github.com/ET-DRC/Home/files/13572380/20231205_CDMS_Specs.pdf)), William and Denis
+
 
 (11:20 am) DAYCLI introduction ([20231205_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13571405/20231205_DAYCLI.pdf)), Denis
 
