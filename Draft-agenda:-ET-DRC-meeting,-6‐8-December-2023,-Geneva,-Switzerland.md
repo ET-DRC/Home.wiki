@@ -4,8 +4,7 @@ General draft agenda ([ET-DRC_DraftAgenda.pdf](https://github.com/ET-DRC/Home/fi
 
 hybrid format : face to face and videoconferencing remote access
 
-[ Zoom Meeting https://wmo-int.zoom.us/j/88698461359?pwd=YwqJZuXiwYlC5DSZ1pnoELVf89sYCh.1](https://wmo-int.zoom.us
-/j/88698461359?pwd=YwqJZuXiwYlC5DSZ1pnoELVf89sYCh.1)
+[ Zoom Meeting](https://wmo-int.zoom.us/j/88698461359?pwd=YwqJZuXiwYlC5DSZ1pnoELVf89sYCh.1)
 
 hours : 9:00 to 17:00 Central European Time (CET) with short breaks during morning and afternoon sessions and 90 minutes lunch break, except day 1 which would be 9:30 to 17:30
 
