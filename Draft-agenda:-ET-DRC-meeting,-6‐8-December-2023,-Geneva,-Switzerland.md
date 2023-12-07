@@ -24,9 +24,13 @@ Status on WMO-No.1131 ([20231205_CDMS_Specs.pdf](https://github.com/ET-DRC/Home/
 
 (11:20 am) DAYCLI introduction ([20231205_DAYCLI.pdf](https://github.com/ET-DRC/Home/files/13571405/20231205_DAYCLI.pdf)), Denis
 
-DAYCLI handbook ([20231206 - DAYCLI handbook.pdf](https://github.com/ET-DRC/Home/files/13572425/20231206.-.DAYCLI.handbook.pdf)), William
+DAYCLI ([20231206 - DAYCLI handbook.pdf](https://github.com/ET-DRC/Home/files/13572425/20231206.-.DAYCLI.handbook.pdf)), William
+
+DAYCLI Guidelines [DAYCLI specific text - 6 Mar version clean.pdf](https://github.com/ET-DRC/Home/files/13597056/DAYCLI.specific.text.-.6.Mar.version.clean.1.pdf)
 
 DAYCLI brainstorming, all
+[DAYCLI specific text - 6 Mar version clean(1).pdf](https://github.com/ET-DRC/Home/files/13597056/DAYCLI.specific.text.-.6.Mar.version.clean.1.pdf)
+
 
 ## Afternoon: Provenance
 
