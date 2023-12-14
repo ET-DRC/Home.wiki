@@ -72,7 +72,8 @@ PROV in Ophidia and YProv
 Brainstorming on strategy for promoting and accelerating dataset assessment incl. climate indicators for WMO Climate Catalogue.
 Introductory presentation by Christina on the status of datasets assessments and WMO Climate Catalogue. Discussion on how to proceed with additional assessments (Provenance ?), Standard and implementation machine to machine (Peng) ?
 
-Christina, Robert, Uli, Peng
+Data Assessments & Climate Data Catalogue Status, [Christina-Lief_ET-DRC_Assessment and Catalogue.pdf](https://github.com/ET-DRC/Home/files/13672274/Christina-Lief_ET-DRC_Assessment.and.Catalogue.pdf), Christina
+
 
 ## Afternoon: Marine Climatology
 The SERCOM Management Group (MG) decided to move ownership of marine climatology from SC MMO to SC CLI (already captured in ToR of SC CLI). It was also decided to move marine climatology content from WMO 558 and WMO 471 to WMO 1238 (Manual on High-Quality Global Data Management Framework for Climate) and relevant documents. 
