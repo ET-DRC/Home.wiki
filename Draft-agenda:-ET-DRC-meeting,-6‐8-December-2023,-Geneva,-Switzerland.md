@@ -83,13 +83,8 @@ Background on the Marine Climate Data System (MCDS),[MCDS_Background.pdf](https:
 
 # Friday 8 December 2023
 
-## Morning WMO-No.1238 and WMO-No.49
-WMO 1238 and WMO 49 incl. aspects of/links to hydrology and marine
-William, Peng, Axel, Uli
+Full ET DRC meeting (hybrid), [20231208_Full_ET-DRC_Meetings.pptx](https://github.com/ET-DRC/Home/files/13672202/20231208_Full_ET-DRC_Meetings.pptx)
 
-## Afternoon
-
-Wrap-up and full ET DRC meeting (hybrid), William, Peng, Axel, Uli
 
 * SERCOM-3 preparations (Christina, Denis, Peer)
 * Miscellaneous (all)
@@ -102,12 +97,5 @@ Wrap-up and full ET DRC meeting (hybrid), William, Peng, Axel, Uli
 
 
 
-# Expected deliverables
 
-* WMO-No. 1131 final draft update
-* Draft requirements for DAYCLI monitoring and promotion
-* Draft action plan for integrating data management aspects of Marine Climatology into ET DRC portfolio
-* Draft action plan for promoting regional, subregional and national dataset assessment incl. climate indicators for WMO Climate Catalogue
-* Draft requirements list for Climate Data Provenance
-* Draft implications for updates of WMO-No. 1238 and WMO-No. 49
 
