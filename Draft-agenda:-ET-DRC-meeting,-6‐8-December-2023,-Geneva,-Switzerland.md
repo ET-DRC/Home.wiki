@@ -28,8 +28,9 @@ DAYCLI ([20231206 - DAYCLI handbook.pdf](https://github.com/ET-DRC/Home/files/13
 
 DAYCLI Guidelines [DAYCLI specific text - 6 Mar version clean.pdf](https://github.com/ET-DRC/Home/files/13597056/DAYCLI.specific.text.-.6.Mar.version.clean.1.pdf)
 
+DAYCLI Statistics [Axel Andersson_DAYCLI Statistics.pdf](https://github.com/ET-DRC/Home/files/13672141/Axel.Andersson_DAYCLI.Statistics.pdf), Axel
+
 DAYCLI brainstorming, all
-[DAYCLI specific text - 6 Mar version clean(1).pdf](https://github.com/ET-DRC/Home/files/13597056/DAYCLI.specific.text.-.6.Mar.version.clean.1.pdf)
 
 
 ## Afternoon: Provenance
@@ -55,7 +56,7 @@ Use case: Provenance and Lineage in Data Management ([Use case provenance data m
 
 WMO Stewardship Maturity Matrix for Climate Data (SMM-CD) –Introduction & Provenance ([20231206_WMO_SMM-CD_GePeng.pdf](https://github.com/ET-DRC/Home/files/13570324/20231206_WMO_SMM-CD_GePeng.pdf)), Peng
 
-Development of the Climate Data Model, Dave
+Development of the Climate Data Model, [ET-DRC_CDM.pdf](https://github.com/ET-DRC/Home/files/13672175/ET-DRC_CDM.pdf), Dave
 
 ### Climate Europe 2
 [PROV Templates in Climate4Impact and KNMI Landscape]
@@ -78,7 +79,7 @@ The SERCOM Management Group (MG) decided to move ownership of marine climatology
 
 William to present the current planning for materializing the above decision based on his work during the ET DRC working session preparatory phase (27 Nov.- 5 Dec). The meeting participants will discuss further implications.
 
-William, Axel
+Background on the Marine Climate Data System (MCDS),[MCDS_Background.pdf](https://github.com/ET-DRC/Home/files/13672165/MCDS_Background.pdf), Axel
 
 # Friday 8 December 2023
 
