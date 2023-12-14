@@ -81,6 +81,7 @@ The SERCOM Management Group (MG) decided to move ownership of marine climatology
 William to present the current planning for materializing the above decision based on his work during the ET DRC working session preparatory phase (27 Nov.- 5 Dec). The meeting participants will discuss further implications.
 
 Background on the Marine Climate Data System (MCDS),[MCDS_Background.pdf](https://github.com/ET-DRC/Home/files/13672165/MCDS_Background.pdf), Axel
+SERCOM CLI links with Marine Climatology, [20231207_Marine Climate.pdf](https://github.com/ET-DRC/Home/files/13672357/20231207_Marine.Climate.pdf), William
 
 # Friday 8 December 2023
 
