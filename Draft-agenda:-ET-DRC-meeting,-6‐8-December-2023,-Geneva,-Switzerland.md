@@ -83,7 +83,7 @@ Background on the Marine Climate Data System (MCDS),[MCDS_Background.pdf](https:
 
 # Friday 8 December 2023
 
-Full ET DRC meeting (hybrid), [20231208_Full_ET-DRC_Meetings.pptx](https://github.com/ET-DRC/Home/files/13672202/20231208_Full_ET-DRC_Meetings.pptx)
+Full ET DRC meeting (hybrid), [20231208_Full_ET-DRC_Meetings.pdf](https://github.com/ET-DRC/Home/files/13672217/20231208_Full_ET-DRC_Meetings.pdf)
 
 
 * SERCOM-3 preparations (Christina, Denis, Peer)
