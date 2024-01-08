@@ -63,7 +63,7 @@ PROV Templates in Climate4Impact and KNMI Landscape ([WMO Prov KNMI.pdf](https:/
 
 PROV in ESMValTool
 
-PROV in Ophidia and YProv, [PROV_in_Ophidia_and_yProv.pdf](https://github.com/ET-DRC/Home/files/13861439/PROV_in_Ophidia_and_yProv.pdf), Fabricia and Sandro
+PROV in Ophidia and YProv ([PROV_in_Ophidia_and_yProv.pdf](https://github.com/ET-DRC/Home/files/13861439/PROV_in_Ophidia_and_yProv.pdf)), Fabricia and Sandro
 
 # Thursday 7 December 2023
 
