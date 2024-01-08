@@ -76,8 +76,7 @@ Data Assessments & Climate Data Catalogue Status, [Christina-Lief_ET-DRC_Assessm
 
 WMO Stewardship Maturity Matrix for Climate Data (SMM-CD) –Introduction & Provenance ([20231206_WMO_SMM-CD_GePeng.pdf](https://github.com/ET-DRC/Home/files/13570324/20231206_WMO_SMM-CD_GePeng.pdf)), Peng
 
-Guideline and Framework to document and report quality information [20231207_WMO_DocumentingAssessmentReults_GePeng.pptx](https://github.com/ET-DRC/Home/files/13860912/20231207_WMO_DocumentingAssessmentReults_GePeng.pptx), Peng
-
+Guideline and Framework to document and report quality information [20231207_WMO_DocumentingAssessmentReults_GePeng.pdf](https://github.com/ET-DRC/Home/files/13860973/20231207_WMO_DocumentingAssessmentReults_GePeng.pdf), Peng
 
 ## Afternoon: Marine Climatology
 The SERCOM Management Group (MG) decided to move ownership of marine climatology from SC MMO to SC CLI (already captured in ToR of SC CLI). It was also decided to move marine climatology content from WMO 558 and WMO 471 to WMO 1238 (Manual on High-Quality Global Data Management Framework for Climate) and relevant documents. 
