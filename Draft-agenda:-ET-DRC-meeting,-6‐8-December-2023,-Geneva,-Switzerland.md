@@ -61,9 +61,9 @@ Development of the Climate Data Model ([ET-DRC_CDM.pdf](https://github.com/ET-DR
 ### Climate Europe 2
 PROV Templates in Climate4Impact and KNMI Landscape ([WMO Prov KNMI.pdf](https://github.com/ET-DRC/Home/files/13819566/WMO.Prov.KNMI.pdf)), Alessandro
 
-PROV in ESMValTool
+PROV in ESMValTool ([20231206_esmvaltool_provenance_wmo.pdf](https://github.com/ET-DRC/Home/files/1397533/20231206_esmvaltool_provenance_wmo.pdf)), Klauss
 
-PROV in Ophidia and YProv ([PROV_in_Ophidia_and_yProv.pdf](https://github.com/ET-DRC/Home/files/13861439/PROV_in_Ophidia_and_yProv.pdf)), Fabricia and Sandro
+PROV in Ophidia and YProv ([PROV_in_Ophidia_and_yProv.pdf](https://github.com/ET-DRC/Home/files/13861439/PROV_in_Ophidia_and_yProv.pdf)), Fabrizio and Sandro
 
 # Thursday 7 December 2023
 
