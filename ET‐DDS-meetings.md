@@ -1,5 +1,8 @@
 # Meeting of the 2 October 2024
+[Agenda](https://github.com/user-attachments/files/17261255/Agenda_OnlineMeeting021024.pdf)
+
 [Report](https://github.com/user-attachments/files/17261123/20241002_OnlineMeeting021024_report.pdf)
 
-
 [Workplan elements](https://github.com/user-attachments/files/17261221/Tasks.pdf)
+
+[SERCOM & INFCOM structure](https://github.com/user-attachments/files/17261281/20241002_ET-DDS.pdf)
