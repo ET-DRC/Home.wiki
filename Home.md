@@ -8,5 +8,5 @@ Welcome to the ET-DDS wiki!
 
 # ET-DDS Tasks:
 
-      ## [WMO-No. 1131 Climate Data Management System Specifications](https://github.com/ET-DRC/WMO-No.1131/wiki)
-      ## [DAYCLI message](https://github.com/ET-DRC/DAYCLI-message/wiki)
+> ## [WMO-No. 1131 Climate Data Management System Specifications](https://github.com/ET-DRC/WMO-No.1131/wiki)
+> ## [DAYCLI message](https://github.com/ET-DRC/DAYCLI-message/wiki)
