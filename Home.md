@@ -6,7 +6,10 @@ Welcome to the ET-DDS wiki!
 
 # [ET-DRC face-to-face Meeting 6-8 December 2023](https://github.com/ET-DRC/Home/wiki/ET%E2%80%90DRC-face-to-face-meeting,-6%E2%80%908-December-2023)
 
-# ET-DDS Tasks:
+# ET-DDS Tasks
 
 > ## [WMO-No. 1131 Climate Data Management System Specifications](https://github.com/ET-DRC/WMO-No.1131/wiki)
 > ## [DAYCLI message](https://github.com/ET-DRC/DAYCLI-message/wiki)
+
+# Standing Committee on Climate Services
+Meetings
