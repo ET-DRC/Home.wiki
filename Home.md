@@ -11,7 +11,7 @@ Welcome to the Expert Team on Data Development and Stewardship (ET-DDS) wiki!
 > ## [WMO-No. 1131 Climate Data Management System Specifications](https://github.com/ET-DRC/WMO-No.1131/wiki)
 > ## [DAYCLI message](https://github.com/ET-DRC/DAYCLI-message/wiki)
 
-# Standing Committee on Climate Services (DC-CLI)
+# Standing Committee on Climate Services (SC-CLI)
 ## [Meeting of the 11 October 2024](https://github.com/user-attachments/files/17354923/SC-CLI_Introduction_meeting_v2.pdf)
 
 # ET-DDS Useful links
