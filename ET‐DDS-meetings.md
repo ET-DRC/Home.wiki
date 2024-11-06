@@ -11,4 +11,5 @@
 
 # Meeting of the 5 November 2024
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2024/20241105_OnlineMeeting.pdf)
-[Review Technical Regulations-Early warning services information and products(https://github.com/ET-DRC/Home/blob/main/Meetings/2024/20241105_EWS-TR_Draft%201.00_2024-10-10_clean2share.pdf)
+
+[Review Technical Regulations-Early warning services information and products](https://github.com/ET-DRC/Home/blob/main/Meetings/2024/20241105_EWS-TR_Draft%201.00_2024-10-10_clean2share.pdf)
