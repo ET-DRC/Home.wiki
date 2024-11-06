@@ -8,3 +8,6 @@
 [SERCOM & INFCOM structure](https://github.com/user-attachments/files/17261281/20241002_ET-DDS.pdf)
 
 [ET-DDS Tasks Summary: 2021-2024](https://github.com/user-attachments/files/17261298/ET-DDS_Summary2021-2024_V2.pdf)
+
+# Meeting of the 5 November 2024
+[Report](https://github.com/user-attachments/files/17261255/20241105_OnlineMeeting.pdf)
