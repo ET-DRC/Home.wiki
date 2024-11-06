@@ -15,3 +15,4 @@ Welcome to the Expert Team on Data Development and Stewardship (ET-DDS) wiki!
 ## [Meeting of the 11 October 2024](https://github.com/user-attachments/files/17354923/SC-CLI_Introduction_meeting_v2.pdf)
 
 # ET-DDS Useful links
+## [Paper on Climate Reference Stations](https://rmets.onlinelibrary.wiley.com/doi/10.1002/joc.8406)
