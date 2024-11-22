@@ -17,3 +17,4 @@ Welcome to the Expert Team on Data Development and Stewardship (ET-DDS) wiki!
 # ET-DDS Useful links
 ## [Paper on Climate Reference Stations](https://rmets.onlinelibrary.wiley.com/doi/10.1002/joc.8406)
 ## [List of WMO Docs related on Climate](https://github.com/ET-DRC/Home/blob/main/util/WMO%20Climate%20documents/WMO%20Climate%20Docs.xlsx)
+## [Access to climate datasets]
