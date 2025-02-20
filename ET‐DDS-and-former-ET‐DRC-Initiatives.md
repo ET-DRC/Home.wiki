@@ -1,15 +1,14 @@
 
 
 ## Climatology Training at the Argentinean National Met Service, November 2024
-Rupa Kumar Kolli (ET-CSIS), National Framework for Climate Services
-Reinaldo Silveira (ET-DDS), Stewardship Maturity Matrix
-José A. Guijarro (ET-DDS), Homogenization
-Denis STUBER 
+Rupa Kumar Kolli (ET-CSIS), National Framework for Climate Services /
+Reinaldo Silveira (ET-DDS), Stewardship Maturity Matrix /
+José A. Guijarro (ET-DDS), Homogenization /
 
 ## Workshop on enhancing data-sharing in the Southern African region, CLIMSA, July 2024
-Status of DAYCLI implementation, Jay Lawrimore, NCEI
-Climate data stewardship, Ge Peng, WMO ET-DDS
-John Kennedy, Chair, WMO ET-Climate Monitoring and Assessment
+Status of DAYCLI implementation, Jay Lawrimore, NCEI /
+Climate data stewardship, Ge Peng, WMO ET-DDS /
+John Kennedy, Chair, WMO ET-Climate Monitoring and Assessment /
 Denis STUBER, WMO ET-DDS
 
 ## SADC/CLIMSA Workshop on Data Rescue, CDMS and Homogenization, South Africa, July-August 25023
