@@ -4,6 +4,19 @@
 Rupa Kumar Kolli (ET-CSIS), National Framework for Climate Services
 Reinaldo Silveira (ET-DDS), Stewardship Maturity Matrix
 José A. Guijarro (ET-DDS), Homogenization
+Denis STUBER 
+
+## Workshop on enhancing data-sharing in the Southern African region, CLIMSA, July 2024
+Status of DAYCLI implementation, Jay Lawrimore, NCEI
+Climate data stewardship, Ge Peng, WMO ET-DDS
+John Kennedy, Chair, WMO ET-Climate Monitoring and Assessment 
+Denis STUBER, WMO ET-DDS
+
+## SADC/CLIMSA Workshop on Data Rescue, CDMS and Homogenization, South Africa, July-August 25023
+
+## SADC/CLIMSA Workshop on Data Sharing, Angola June 2023
+
+
 
 
 ## Joint session meeting on Provenance and Traceability with Climateurope2 project, December 2023
