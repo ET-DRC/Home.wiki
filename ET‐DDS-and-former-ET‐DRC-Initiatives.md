@@ -4,7 +4,7 @@
  See ...
 
 
-# WMO Regional Consultations on data Rescue, July 2023
+## WMO Regional Consultations on data Rescue, July 2023
 4 July 2023 English with Spanish interpretation for RA III and RA IV
 5 July 2023 English with French interpretation for RA I and RA VI
 6 July 2023 English with Russian interpretation for RA II and RA V
@@ -13,15 +13,15 @@ Content:
 (2) Open discussion on Member needs and requirements (Members, Regional Working Groups),
 (3) Feedback and potential follow-up (SERCOM/INFCOM experts, partners, WMO Secretariat).
 
-# WMO Training Workshops on generating basic climate statistics, November and December 2022
+## WMO Training Workshops on generating basic climate statistics, November and December 2022
 The workshops were online via Zoom, and each was in six 90 minute sessions (details below)
 stretched over two weeks for each course. The two courses were run back-to-back over a 4
 week period. Workshops conducted by IDEMS International
 
-# Second GCOS Climate Observation Conference and Technical Conference on Meteorological and Environmental Instruments and Methods of Observation, 2022
+## Second GCOS Climate Observation Conference and Technical Conference on Meteorological and Environmental Instruments and Methods of Observation, 2022
 ET-DRC Poster on exchanging widely daily data together with its quality information: a WMO initiative
 
-# WMO Regional Consultations on calculating and collecting Climatological Standard Normals June 2021
+## WMO Regional Consultations on calculating and collecting Climatological Standard Normals June 2021
 30 June 2021 English with Spanish interpretation for RA III and RA IV
 29 June 2021 English with Russian interpretation for RA II and RA VI
 28 June 2021 English for RA II [Exchanging widely daily data together with its quality information: a WMO initiative](https://cdn.eventsforce.net/files/ef-xnn67yq56ylu/website/34/topic_4_-_denis_stuber_20220930_poster_daycli_sans-reperes_v2.pdf)
