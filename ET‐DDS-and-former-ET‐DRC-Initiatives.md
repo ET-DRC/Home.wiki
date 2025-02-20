@@ -18,11 +18,8 @@ Denis STUBER, WMO ET-DDS
 
 ## SADC/CLIMSA Workshop on Data Sharing, Angola June 2023
 
-
-
-
 ## Joint session meeting on Provenance and Traceability with Climateurope2 project, December 2023
- See ...
+ See [Joint session meeting ET-DRC / Climateurope2](https://github.com/ET-DRC/Home/wiki/ET%E2%80%90DRC-face-to-face-meeting,-6%E2%80%908-December-2023)
 
 
 ## WMO Regional Consultations on data Rescue, July 2023
