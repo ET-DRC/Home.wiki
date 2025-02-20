@@ -1,6 +1,6 @@
 
 
-# joint session meeting on Provenance and Traceability with Climateurope2 project, December 2023
+# Joint session meeting on Provenance and Traceability with Climateurope2 project, December 2023
 See ...
 
 
@@ -18,7 +18,7 @@ The workshops were online via Zoom, and each was in six 90 minute sessions (deta
 stretched over two weeks for each course. The two courses were run back-to-back over a 4
 week period. Workshops conducted by IDEMS International
 
-# Second GCOS Climate Observation Conference and Technical Conference on Meteorological and Environmental Instruments and Methods of Observation (2022)
+# Second GCOS Climate Observation Conference and Technical Conference on Meteorological and Environmental Instruments and Methods of Observation, 2022
 ET-DRC Poster on exchanging widely daily data together with its quality information: a WMO initiative
 
 # WMO Regional Consultations on calculating and collecting Climatological Standard Normals June 2021
