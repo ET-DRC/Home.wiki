@@ -1,9 +1,9 @@
 
 
 ## Climatology Training at the Argentinean National Met Service, November 2024
-Rupa Kumar Kolli(ET-CSIS), National Framework for Climate Services
+Rupa Kumar Kolli (ET-CSIS), National Framework for Climate Services
 Reinaldo Silveira (ET-DDS), Stewardship Maturity Matrix
-José A. Guijarro(ET-DDS), Homogenization
+José A. Guijarro (ET-DDS), Homogenization
 
 
 ## Joint session meeting on Provenance and Traceability with Climateurope2 project, December 2023
