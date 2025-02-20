@@ -9,7 +9,7 @@ Denis STUBER
 ## Workshop on enhancing data-sharing in the Southern African region, CLIMSA, July 2024
 Status of DAYCLI implementation, Jay Lawrimore, NCEI
 Climate data stewardship, Ge Peng, WMO ET-DDS
-John Kennedy, Chair, WMO ET-Climate Monitoring and Assessment 
+John Kennedy, Chair, WMO ET-Climate Monitoring and Assessment
 Denis STUBER, WMO ET-DDS
 
 ## SADC/CLIMSA Workshop on Data Rescue, CDMS and Homogenization, South Africa, July-August 25023
