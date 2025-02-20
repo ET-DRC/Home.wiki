@@ -5,6 +5,9 @@ Rupa Kumar Kolli (ET-CSIS), National Framework for Climate Services /
 Reinaldo Silveira (ET-DDS), Stewardship Maturity Matrix /
 José A. Guijarro (ET-DDS), Homogenization /
 
+## Angola Data Rescue Pilot Project, 2023-2024
+Definition of a pilot project for Angola in collaborating with INAMET, SADC, KNMI, IEDRO, IDEMS, and MFI to recover and preserve climate data in Angola.
+
 ## Workshop on enhancing data-sharing in the Southern African region, CLIMSA, July 2024
 Status of DAYCLI implementation, Jay Lawrimore, NCEI /
 Climate data stewardship, Ge Peng, WMO ET-DDS /
