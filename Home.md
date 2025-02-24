@@ -2,7 +2,7 @@ Welcome to the Expert Team on Data Development and Stewardship (ET-DDS) wiki!
 
 # [ET-DDS and former ET-DRC Initiatives](https://github.com/ET-DRC/Home/wiki/ET%E2%80%90DDS-and-former-ET%E2%80%90DRC-Initiatives)
 
-# [ET-DDS Meetings (2024-2027)](https://github.com/ET-DRC/Home/wiki/ET%E2%80%90DDS-meetings)
+# [ET-DDS Meetings (2024-2027)](https://github.com/ET-DRC/Home/wiki/ET%E2%80%90DDS-meetings-(2024%E2%80%902027))
 
 # [ET-DRC Meetings (2020-2024)](https://github.com/ET-DRC/Home/wiki/ET%E2%80%90DRC-meetings)
 
