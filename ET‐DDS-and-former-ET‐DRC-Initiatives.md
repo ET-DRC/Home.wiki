@@ -5,6 +5,9 @@ Rupa Kumar Kolli (ET-CSIS), National Framework for Climate Services /
 Reinaldo Silveira (ET-DDS), Stewardship Maturity Matrix /
 José A. Guijarro (ET-DDS), Homogenization /
 
+## Liberia, Uganda and Bangladesh, 2024
+With IDEMS International: climate database audit, Climate statistics workshop and climate Data Rescue project.
+
 ## Angola Data Rescue Pilot Project, 2023-2024
 Definition of a pilot project for Angola in collaborating with INAMET, SADC, KNMI, IEDRO, IDEMS, and MFI to recover and preserve climate data in Angola.
 
