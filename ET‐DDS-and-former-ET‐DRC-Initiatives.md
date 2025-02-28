@@ -45,4 +45,4 @@ ET-DRC Poster on exchanging widely daily data together with its quality informat
 ## WMO Regional Consultations on calculating and collecting Climatological Standard Normals June 2021
 30 June 2021 English with Spanish interpretation for RA III and RA IV
 29 June 2021 English with Russian interpretation for RA II and RA VI
-28 June 2021 English for RA II [Exchanging widely daily data together with its quality information: a WMO initiative](https://cdn.eventsforce.net/files/ef-xnn67yq56ylu/website/34/topic_4_-_denis_stuber_20220930_poster_daycli_sans-reperes_v2.pdf)
+28 June 2021 English for RA II [Exchanging widely daily data together with its quality information: a WMO initiative]
