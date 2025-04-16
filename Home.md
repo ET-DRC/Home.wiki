@@ -14,7 +14,9 @@ Welcome to the Expert Team on Data Development and Stewardship (ET-DDS) wiki!
 > ## [DAYCLI message](https://github.com/ET-DRC/DAYCLI-message/wiki)
 
 # Standing Committee on Climate Services (SC-CLI)
-## [Meeting of the 11 October 2024](https://github.com/user-attachments/files/17354923/SC-CLI_Introduction_meeting_v2.pdf)
+## [SC-CLI Meeting on-line October 2024](https://github.com/user-attachments/files/17354923/SC-CLI_Introduction_meeting_v2.pdf)
+## [SC-CLI-8 Meeting February 2025](https://community.wmo.int/en/activity-areas/climate-services/meetings/eighth-session-standing-committee-climate-services)
+
 
 # ET-DDS Useful links
 ## [Paper on Climate Reference Stations](https://rmets.onlinelibrary.wiley.com/doi/10.1002/joc.8406)
