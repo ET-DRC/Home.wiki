@@ -3,6 +3,8 @@
 
 [See also](https://github.com/wmo-im/BUFR4/issues/238)
 
+[Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20250606_ET-DDS_Report_DAYCLI.pdf)
+
 # Meeting of the 28 May 2025
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/28052025_ET-DDS_OnlineMeeting.pdf)
 
