@@ -8,3 +8,5 @@
 [Kazhydromet -Department of information technology](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/Kazhydromet_presentation3.pdf)
 
 [Douglas Rao -Machine learning in climate data](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/ESMO_Machine%20learning%20in%20climate%20data4.pdf)
+
+[Expert Team on Data development and Stewardship (ET-DDS)](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/ET-DDS_MCCCV.pdf)
