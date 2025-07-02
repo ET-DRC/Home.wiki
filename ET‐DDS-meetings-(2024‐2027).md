@@ -1,3 +1,5 @@
+## 23-26 June 2025, Workshop on "Needs and Applications of Climate Data Management to Support State of the Climate Reporting"
+
 ## Meeting of the 6 June 2025, brainstorming on the DAYCLI message
 [Agenda and context](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20250607_V0-%20DAYCLI.pdf)
 
