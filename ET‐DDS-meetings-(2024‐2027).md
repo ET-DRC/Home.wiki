@@ -1,33 +1,33 @@
-# Meeting of the 6 June 2025, brainstorming on the DAYCLI message
+## Meeting of the 6 June 2025, brainstorming on the DAYCLI message
 [Agenda and context](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20250607_V0-%20DAYCLI.pdf)
 
 [See also](https://github.com/wmo-im/BUFR4/issues/238)
 
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20250606_ET-DDS_Report_DAYCLI.pdf)
 
-# Meeting of the 28 May 2025
+## Meeting of the 28 May 2025
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/28052025_ET-DDS_OnlineMeeting.pdf)
 
-# Meeting of the 22 April 2025
+## Meeting of the 22 April 2025
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20250422_ET-DDS_OnlineMeeting.pdf)
 
-# Meeting of the 12 March 2025
+## Meeting of the 12 March 2025
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20250312_ET-DDS_OnlineMeeting.pdf)
 
-# Meeting of the 11 February 2025
+## Meeting of the 11 February 2025
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20250211_OnlineMeeting_Version2.pdf)
 
-# Meeting of the 11 December 2024
+## Meeting of the 11 December 2024
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2024/20241211_OnlineMeeting.pdf)
 
 [Talk: WMO Stewardship Maturity Matrix for Climate Data (SMM-CD) and the WMO Climate Data Catalogue](https://github.com/ET-DRC/Home/blob/main/Meetings/2024/ET-DDS-SMM-CD-11122024.pdf)
 
-# Meeting of the 5 November 2024
+## Meeting of the 5 November 2024
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2024/20241105_OnlineMeeting.pdf)
 
 [Review Technical Regulations-Early warning services information and products](https://github.com/ET-DRC/Home/blob/main/Meetings/2024/20241105_EWS-TR_Draft%201.00_2024-10-10_clean2share.pdf)
 
-# Meeting of the 2 October 2024
+## Meeting of the 2 October 2024
 [Agenda](https://github.com/user-attachments/files/17261255/Agenda_OnlineMeeting021024.pdf)
 
 [Report](https://github.com/user-attachments/files/17261123/20241002_OnlineMeeting021024_report.pdf)
