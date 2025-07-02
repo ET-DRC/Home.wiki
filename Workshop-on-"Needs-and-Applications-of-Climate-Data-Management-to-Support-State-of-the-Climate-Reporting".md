@@ -11,4 +11,6 @@
 
 [Expert Team on Data development and Stewardship (ET-DDS)](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/ET-DDS_MCCCV.pdf)
 
+[Expert Team on Monitoring and Communicating Climate Variability and Change (ET-MCCVC)](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/ETMCCVC_Overview_presentation.pdf)
+
 [DAYCLI message](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/20250624_V1-%20DAYCLI.pdf)
