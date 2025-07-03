@@ -15,8 +15,12 @@
 
 [Expert Team on Monitoring and Communicating Climate Variability and Change (ET-MCCVC)](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/ETMCCVC_Overview_presentation.pdf)
 
+[ET-MCCVC Datasets overview](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/ETMCCVC_dataset_overview.pdf)
+
 [DAYCLI message](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/20250624_V1-%20DAYCLI.pdf)
 
 ## **References**
 
 [Climate Data Management System Specifications, WMO-No. 1131, Edition 2025](https://library.wmo.int/fr/records/item/51447-climate-data-management-system-specifications?offset=1)
+
+[Manual on the High Quality Global Data Management Framework for Climate – an outline and proposed evolution pathway](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/ET-IM%20WMO%20No%201238%2016Apr2025%20vs%203.pdf)
