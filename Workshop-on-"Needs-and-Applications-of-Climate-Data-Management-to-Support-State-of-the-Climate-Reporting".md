@@ -21,6 +21,8 @@
 
 [DAYCLI message](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/20250624_V1-%20DAYCLI.pdf)
 
+[Stewardship Maturity Matrix for Climate Data](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/Workshop%20June/Presentations/ET-DDS_MCCCV_CD-SMM_20250623.pdf)
+
 ## **References**
 
 [Climate Data Management System Specifications, WMO-No. 1131, Edition 2025](https://library.wmo.int/fr/records/item/51447-climate-data-management-system-specifications?offset=1)
