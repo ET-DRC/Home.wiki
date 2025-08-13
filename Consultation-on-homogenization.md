@@ -10,8 +10,9 @@
 
 How to implement homogenization process?
 
-Discussion
+[Discussion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Discussion.pdf)
 
-Conclusion
+[Conclusion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Conclusion.pdf)
+
 
 Survey 
