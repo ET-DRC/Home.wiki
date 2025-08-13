@@ -1,4 +1,4 @@
-Introduction and presentation of the Agenda
+[Introduction and presentation of the Agenda](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Introduction.pdf)
 
 Homogenization: What? Why? Examples? Software packages? Reference?
 
