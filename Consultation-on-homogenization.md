@@ -4,9 +4,9 @@
 
 [Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary.pdf)
 
-Use Case: a Regional Climate Centre
+[Use Case: a Regional Climate Centre](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
-Use Case: a NMHS
+[Use Case: a NMHS](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
 How to implement homogenization process?
 
