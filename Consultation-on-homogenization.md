@@ -15,4 +15,4 @@ How to implement homogenization process?
 [Conclusion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Conclusion.pdf)
 
 
-Survey 
+[Survey](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/survey/WMO%20Survey%20on%20Climate%20Data%20Homogenization%20Practices.pdf) 
