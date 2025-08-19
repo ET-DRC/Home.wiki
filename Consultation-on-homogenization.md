@@ -8,7 +8,7 @@
 
 [Use Case: a NMHS (Madagascar & Hungary)](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
-How to implement homogenization process?
+[How to implement homogenization process?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/implementation/Homogenization_Process_WMO.pdf)
 
 [Discussion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Discussion.pdf)
 
