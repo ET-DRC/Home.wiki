@@ -17,7 +17,7 @@ Climate data stewardship, Ge Peng, WMO ET-DDS /
 John Kennedy, Chair, WMO ET-Climate Monitoring and Assessment /
 Denis STUBER, WMO ET-DDS
 
-## SADC/CLIMSA Workshop on Data Rescue, CDMS and Homogenization, South Africa, July-August 25023
+## SADC/CLIMSA Workshop on Data Rescue, CDMS and Homogenization, South Africa, July-August 2023
 
 ## SADC/CLIMSA Workshop on Data Sharing, Angola June 2023
 
