@@ -1,3 +1,6 @@
+Meeting of the 20 August 2025
+[Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20250820_ET-DDS_Report.pdf)
+
 ## Astana Workshop 23-26 June 2025 on "Needs and Applications of Climate Data Management to Support State of the Climate Reporting"
 [Report and presentations](https://github.com/ET-DRC/Home/wiki/Workshop-on-%22Needs-and-Applications-of-Climate-Data-Management-to-Support-State-of-the-Climate-Reporting%22)
 
