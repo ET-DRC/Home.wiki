@@ -1,18 +1,17 @@
-[Introduction and presentation of the Agenda](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Introduction.pdf)
+[1.Introduction and presentation of the Agenda](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Introduction.pdf)
 
-[Homogenization: What? Why? Examples? Software packages? References?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/homogenization_of_climate_series.pdf)
+[2. Homogenization: What? Why? Examples? Software packages? References?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/homogenization_of_climate_series.pdf)
 
-[Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary.pdf)
+[3. Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary.pdf)
 
-[Use Case: a Regional Climate Centre (Argentina & Australia or RA VI)](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
+[4. Use Case: a Regional Climate Centre (Argentina & Australia or RA VI)](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
-[Use Case: a NMHS (Madagascar & Hungary)](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
+[5. Use Case: a NMHS (Madagascar & Hungary)](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
-[How to implement homogenization process?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/implementation/Homogenization_Process_WMO.pdf)
+[6 .How to implement homogenization process?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/implementation/Homogenization_Process_WMO.pdf)
 
-[Discussion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Discussion.pdf)
+[7. Discussion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Discussion.pdf)
 
-[Conclusion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Conclusion.pdf)
+[8. Conclusion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Conclusion.pdf)
 
-
-[Survey](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/survey/WMO%20Survey%20on%20Climate%20Data%20Homogenization%20Practices.pdf) 
+[9. Survey](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/survey/WMO%20Survey%20on%20Climate%20Data%20Homogenization%20Practices.pdf) 
