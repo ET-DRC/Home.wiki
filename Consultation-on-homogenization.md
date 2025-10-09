@@ -8,9 +8,9 @@
 
 5. Use Case: NMHS (Madagascar & Hungary)
 
-[5.1 Hungary use case on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
+> * [5.1 Hungary use case on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
-[5.2 Madagascar use case on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Homogenisation%20use%20case%20Madagascar.pdf)
+> * [5.2 Madagascar use case on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Homogenisation%20use%20case%20Madagascar.pdf)
 
 [6 .How to implement homogenization process?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/implementation/Homogenization_Process_WMO.pdf)
 
