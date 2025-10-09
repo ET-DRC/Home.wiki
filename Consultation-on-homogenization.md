@@ -6,7 +6,7 @@
 
 [4. Use Case: a Regional Climate Centre (Argentina & Australia or RA VI)](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
-5. Use Case: a NMHS (Madagascar & Hungary)
+5. Use Case: NMHS (Madagascar & Hungary)
 
 [5.1 Hungary use case on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
