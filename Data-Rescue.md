@@ -4,4 +4,4 @@
 
 This project lays the foundations for building a comprehensive Data Rescue solution, starting with information gathering, assessment of the current situation, and definition of objectives. The project proposes a secure methodology that continues until the data is made available to users. This pilot project can be replicated in any National Meteorological and Hydrological Service.
 
-## [Presentation from Marlies van der Schee (KNMI): Data Rescue and role of WMO RCCs](https://github.com/ET-DRC/Data-Rescue/blob/main/Presentations/20250925_DARE_Kuwait_small.pdf)
+## [Presentation from Marlies van der Schee (KNMI): Data Rescue and role of WMO RCCs](https://github.com/ET-DRC/Data-Rescue/blob/main/presentations/20250925_DARE_Kuwait_small.pdf)
