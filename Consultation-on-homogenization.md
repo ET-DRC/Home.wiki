@@ -4,7 +4,10 @@
 
 [3. Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary.pdf)
 
-[4. Use Case: a Regional Climate Centre (Argentina & Australia or RA VI)](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
+4. Use Case: Regional Climate Centres (Argentina & Australia)
+> * [4.1 Argentina on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Consultation_homogenization_CRC-SAS.pdf)
+
+> * [4.2 Australiae on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
 5. Use Case: NMHS (Madagascar & Hungary)
 
