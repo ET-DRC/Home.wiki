@@ -6,15 +6,16 @@
 
 4. Use Case: Regional Climate Centres (Argentina & Australia)
 > * [4.1 Pdf presentation from Argentina on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Consultation_homogenization_CRC-SAS.pdf)
+
 > * [4.1 Video presentation from Argentina on 19/11/2025](https://youtu.be/S6yJzV7LNNE)
 
 > * [4.2 Australia on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
 5. Use Case: NMHS (Madagascar & Hungary)
 
-> * [5.1 Hungary use case on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
+> * [5.1 Madagascar use case on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/HomogenisationusecaseMadagascar.pdf)
+> * [5.2 Hungary use case on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
-> * [5.2 Madagascar use case on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/HomogenisationusecaseMadagascar.pdf)
 
 [6 .How to implement homogenization process?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/implementation/Homogenization_Process_WMO.pdf)
 
