@@ -1,6 +1,6 @@
 [1.Introduction and presentation of the Agenda](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Introduction.pdf)
 
-[2. Homogenization: What? Why? Examples? Software packages? References?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/homogenization_of_climate_series.pdf)
+[2. Homogenization: What? Why? Examples? Software packages? References?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_of_climate_series-V2.pdf)
 
 [3. Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary.pdf)
 
