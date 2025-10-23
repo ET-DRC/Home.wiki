@@ -17,7 +17,7 @@
 > * [5.2 Hungary use case on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
 
 
-[6 .How to implement homogenization process?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/implementation/20250926_Homogenization_Process_WMO_V4.pdf)
+[6 .How to implement homogenization process in a NMHS?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/implementation/20250926_Homogenization_Process_WMO_V4.pdf)
 
 [7. Discussion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Discussion.pdf)
 
