@@ -25,4 +25,4 @@
 
 [9. Survey](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/survey/WMO%20Survey%20on%20Climate%20Data%20Homogenization%20Practices.pdf)
 
-[10. Quastions and Answers](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Q&A/Homogenization_Q&A.pdf) 
+[10. Questions and Answers](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Q&A/Homogenization_Q&A.pdf) 
