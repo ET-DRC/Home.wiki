@@ -29,6 +29,6 @@
 
 [8. Conclusion](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Conclusion_November2025.pdf)
 
-[9. Survey](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Survey_November2025.pdf
+[9. Survey](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Survey_November2025.pdf)
 
 [10. Questions and Answers](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Q&A/Homogenization_Q&A.pdf) 
