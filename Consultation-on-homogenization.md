@@ -13,7 +13,7 @@
 
 5. Use Case: NMHS (Madagascar & Hungary)
 
-> * [5.1 Hungary use case on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Template_for_use_case.pdf)
+> * [5.1 Hungary use case on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/HungaroMet_Izsak_2.pdf)
 
 > * [5.2 Madagascar use case on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/HomogenisationusecaseMadagascar.pdf)
 
