@@ -1,6 +1,6 @@
 [1.Introduction and presentation of the Agenda]
 
-[1.1 Introduction and presentation of the Agenda of the 19 November 2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Introduction_20251119.pdf)
+> * [1.1 Introduction and presentation of the Agenda of the 19 November 2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Introduction_20251119.pdf)
 
 [2. Homogenization: What? Why? Examples? Software packages? References?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_of_climate_series_V2.pdf)
 
