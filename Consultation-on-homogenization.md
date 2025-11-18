@@ -8,7 +8,7 @@
 
 [3. Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary_20251023.pdf)
 
-4. Use Case: Regional Climate Centres (Argentina & Australia)
+4. Use Case: Regional Climate Centres (South America & Pacific)
 > * [4.1 Pdf presentation from Argentina on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Consultation_homogenization_CRC-SAS.pdf)
 
 > * [4.1 Video presentation from Argentina on 19/11/2025](https://youtu.be/S6yJzV7LNNE)
