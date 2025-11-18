@@ -15,6 +15,8 @@
 
 > * [4.2 Pdf presentation from Pacific on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Homogenisation_use_case_Pacific_Islands.pdf)
 
+> * [4.2 Video presentation from Pacific on 20/11/2025](> * [4.2 Pdf presentation from Pacific on 20/11/2025](https://youtu.be/mscpG7S5eyQ)
+
 5. Use Case: NMHS (Madagascar & Hungary)
 
 > * [5.1 Hungary use case on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/HungaroMet_Izsak_2.pdf)
