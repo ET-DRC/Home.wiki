@@ -1,4 +1,4 @@
-[1.Introduction and presentation of the Agenda]
+1.Introduction and presentation of the Agenda
 
 > * [1.1 Introduction and presentation of the Agenda of the 19 November 2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Introduction_20251120.pdf)
 
