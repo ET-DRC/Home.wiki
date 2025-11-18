@@ -13,7 +13,7 @@
 
 > * [4.1 Video presentation from Argentina on 19/11/2025](https://youtu.be/S6yJzV7LNNE)
 
-> * [4.2 Australia on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Homogenisation_use_case_Pacific_Islands.pdf)
+> * [4.2 Pdf presentation from Pacific on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Homogenisation_use_case_Pacific_Islands.pdf)
 
 5. Use Case: NMHS (Madagascar & Hungary)
 
