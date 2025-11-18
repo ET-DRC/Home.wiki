@@ -4,12 +4,16 @@
 
 > * [1.2 Introduction and presentation of the Agenda of the 20 November 2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Introduction_20251120.pdf)
 
-[2. Homogenization: What? Why? Examples? Software packages? References?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_of_climate_series_V2.pdf)
+2. Homogenization: What? Why? Examples? Software packages? References?
+
+> * [2.1 Pdf presentation: Homogenization: What? Why? Examples? Software packages? References?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_of_climate_series_V2.pdf)
+
+> * [2.1 Video presentation: Homogenization: What? Why? Examples? Software packages? References?](https://drive.google.com/file/d/1yEKQxTRP1xbzPL69mQ9OCIcuoyYFUSsV/view?usp=sharing)
 
 3. Usage by some NMHSs?
-> * [3.1 Pdf presentation Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary_20251023.pdf)
+> * [3.1 Pdf presentation: Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary_20251023.pdf)
 
-> * [3.1 Video presentation Usage by some NMHSs?](https://youtu.be/mscpG7S5eyQ)
+> * [3.1 Video presentation: Usage by some NMHSs?](https://youtu.be/mscpG7S5eyQ)
 
 4. Use Case: Regional Climate Centres (South America & Pacific)
 > * [4.1 Pdf presentation from Argentina on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Consultation_homogenization_CRC-SAS.pdf)
