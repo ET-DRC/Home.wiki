@@ -7,7 +7,7 @@
 [2. Homogenization: What? Why? Examples? Software packages? References?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_of_climate_series_V2.pdf)
 
 3. Usage by some NMHSs?
-> * [3.1 Pdf presentationUsage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary_20251023.pdf)
+> * [3.1 Pdf presentation Usage by some NMHSs?](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/homogenization_usage_summary_20251023.pdf)
 
 > * [3.1 Video presentation Usage by some NMHSs?](https://youtu.be/mscpG7S5eyQ)
 
