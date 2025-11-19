@@ -16,9 +16,9 @@
 > * [3.1 Video presentation: Usage by some NMHSs?](https://youtu.be/mscpG7S5eyQ)
 
 4. Use Case: Regional Climate Centres (South America & Pacific)
-> * [4.1 Pdf presentation from Argentina on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Consultation_homogenization_CRC-SAS.pdf)
+> * [4.1 Pdf presentation from Southern South America on 19/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Consultation_homogenization_CRC-SAS.pdf)
 
-> * [4.1 Video presentation from Argentina on 19/11/2025](https://youtu.be/S6yJzV7LNNE)
+> * [4.1 Video presentation from Southern South America on 19/11/2025](https://youtu.be/S6yJzV7LNNE)
 
 > * [4.2 Pdf presentation from Pacific on 20/11/2025](https://github.com/ET-DRC/Home/blob/main/consultation/homogenization/Consultation/Homogenisation_use_case_Pacific_Islands.pdf)
 
