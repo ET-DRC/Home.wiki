@@ -1,3 +1,6 @@
+## Meeting of the 12 November 2025
+[Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251112_ET-DDS_Agenda.pdf)
+
 ## Meeting of the 8 October 2025 (SMM-CD)
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/SMM_TopicMeeting_ET_DDS_V2.pdf)
 
