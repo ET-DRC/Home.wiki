@@ -1,5 +1,6 @@
-## Meeting of the 12 November 2025
-[Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251112_ET-DDS_Agenda.pdf)
+## Meeting of the 12 November 2025 and the Writeshop on WMO-No. 1238
+[Report ET-DDS meeting](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251112_ET-DDS_Agenda.pdf)
+[Brainstorming RCC & Climat Monitoring](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251111_Outcome of 1238.pdf)
 
 ## Meeting of the 8 October 2025 (SMM-CD)
 [Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/SMM_TopicMeeting_ET_DDS_V2.pdf)
