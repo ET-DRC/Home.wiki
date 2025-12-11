@@ -1,5 +1,5 @@
 ## Meeting of the 12 November 2025 and the Writeshop on WMO-No. 1238
-[Report ET-DDS meeting](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251112_ET-DDS_Agenda.pdf)
+[Report ET-DDS meeting](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251112_ET-DDS_OnlineMeeting.pdf)
 
 [Brainstorming RCC & Climat Monitoring](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251111_Outcome_1238.pdf)
 
