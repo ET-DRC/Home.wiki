@@ -1,3 +1,6 @@
+## Meeting of the 11 December 2025
+[Report ET-DDS meeting](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251211_ET-DDS_OnlineMeeting.pdf)
+
 ## Meeting of the 12 November 2025 and the Writeshop on WMO-No. 1238
 [Report ET-DDS meeting](https://github.com/ET-DRC/Home/blob/main/Meetings/2025/20251112_ET-DDS_OnlineMeeting.pdf)
 
