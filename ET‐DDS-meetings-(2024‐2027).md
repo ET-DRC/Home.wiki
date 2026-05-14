@@ -1,5 +1,6 @@
 ## Presentation of ET-DDS and ET-MCCVC 5-8 May 2026, Seminar on homogenization
 [SC-CLI Presentation](https://github.com/ET-DRC/Home/blob/main/Workshop/2026/Homogenization/20260505_ET-MCCVC_ET-DDS_V0.4.pdf)
+
 [Survey Presentation](https://github.com/ET-DRC/Home/blob/main/Workshop/2026/Homogenization/survey.pdf)
 
 ## Meeting of the 1st April 2026
