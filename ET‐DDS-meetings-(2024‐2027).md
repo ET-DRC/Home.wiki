@@ -1,5 +1,6 @@
 ## Meeting of the 27 May 2026
 [ET-DDS Report pdf](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20260527_ET-DDS_Meeting_V3.pdf)
+
 [ET-DDS Report docx](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20260527_ET-DDS_Meeting.docx)
 
 ## Presentation of ET-DDS and ET-MCCVC 5-8 May 2026, Seminar on homogenization
