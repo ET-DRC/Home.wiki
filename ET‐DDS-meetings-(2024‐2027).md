@@ -1,3 +1,6 @@
+## Meeting of the 08 July 2026
+[ET-DDS Report pdf](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20260708_ET-DDS_Meeting_V5.pdf)
+
 ## Meeting of the 27 May 2026
 [ET-DDS Report pdf](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20260527_ET-DDS_Meeting_sent.pdf)
 
