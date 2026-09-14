@@ -1,7 +1,7 @@
 ## Conference: Atmospheric Circulation Reconstructions over the Earth, ACRE 2026, Roma
-Abstract : "From Observations to Climate Services: The Journey of One observation"
-StoryBoard
-Presentation
+[Abstract : "From Observations to Climate Services: The Journey of One observation"]
+[StoryBoard]
+[Presentation]
 [References] (https://github.com/ET-DRC/Home/blob/main/Workshop/2026/ACRE_Roma/References_ClimateServices.pdf)
 
 ## Climatology Training at the Argentinean National Met Service, November 2024
