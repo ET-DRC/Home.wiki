@@ -2,7 +2,7 @@
 Abstract : "From Observations to Climate Services: The Journey of One observation"
 StoryBoard
 Presentation
-References
+[References] (https://github.com/ET-DRC/Home/blob/main/Workshop/2026/ACRE_Roma/References_ClimateServices.pdf)
 
 ## Climatology Training at the Argentinean National Met Service, November 2024
 Rupa Kumar Kolli (ET-CSIS), National Framework for Climate Services /
