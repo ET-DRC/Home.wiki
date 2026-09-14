@@ -14,6 +14,7 @@ Welcome to the Expert Team on Data Development and Stewardship (ET-DDS) wiki!
 > ## [DAYCLI message](https://github.com/ET-DRC/DAYCLI-message/wiki)
 > ## [Consultation on homogenization](https://github.com/ET-DRC/Home/wiki/Consultation-on-homogenization)
 > ## [Data Rescue](https://github.com/ET-DRC/Home/wiki/Data-Rescue)
+> ## [Workshop and Conference]
 
 # Standing Committee on Climate Services (SC-CLI)
 ## [SC-CLI Meeting on-line October 2024](https://github.com/user-attachments/files/17354923/SC-CLI_Introduction_meeting_v2.pdf)
