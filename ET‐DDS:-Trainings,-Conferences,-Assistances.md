@@ -1,5 +1,5 @@
 ## Conference: Atmospheric Circulation Reconstructions over the Earth, ACRE 2026, Roma
-Abstract : From Observations to Climate Services: The Journey of One observation
+Abstract : "From Observations to Climate Services: The Journey of One observation"
 StoryBoard
 Presentation
 References
