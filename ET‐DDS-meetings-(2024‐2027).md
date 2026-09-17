@@ -1,4 +1,4 @@
-## Meeting of the 09 September 2026
+## Meeting of the 8 September 2026
 [ET-DDS Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20260909_ET-DDS_Meeting_sent.pdf)
 
 [ClimatEurope2 news](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20260909_climateurope2_to_WMO_update.pdf)
