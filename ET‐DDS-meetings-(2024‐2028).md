@@ -1,3 +1,7 @@
+## Meeting of the 9 December 2026
+[ET-DDS Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20261209_ET-DDS_Meeting_V3.pdf)
+[Presentation: INFCOM-4 and Climate Services ](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20261209_SC-CLI_Meeting.pdf)
+
 ## Meeting of the 4 November 2026
 [ET-DDS Report](https://github.com/ET-DRC/Home/blob/main/Meetings/2026/20261104_ET-DDS_Meeting_sent.pdf)
 
